@@ -3,14 +3,17 @@
 ```
 npm install
 ```
+关于安装依赖，可详见 [安装](安装) 文档。
 
 ## 运行编辑器
-完成 [安装](#安装依赖) 后，执行
+完成安装后，执行
 ```
 npm run dev
 ```
 运行表单编辑器，启动完成后打开 `http://localhost:8080/` 访问。
+关于运行编辑器，可详见 [运行](运行) 文档。
 
+## 编辑表单
 表单编辑器左中右共分为三个区域：  
 <img src="/upupzealot/schema-form-editor/wiki/images/editor-view.png" width="640px" />
 
