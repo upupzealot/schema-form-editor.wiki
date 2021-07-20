@@ -11,7 +11,7 @@ npm run dev
 ```
 运行表单编辑器，启动完成后打开 `http://localhost:8080/` 访问。
 
-表单编辑器左中右共分为三个区域：
+表单编辑器左中右共分为三个区域：  
 <img src="/upupzealot/schema-form-editor/wiki/images/editor-view.png" width="640px" />
 
 #### 组件栏
