@@ -12,7 +12,7 @@ npm run dev
 运行表单编辑器，启动完成后打开 `http://localhost:8080/` 访问。
 
 表单编辑器左中右共分为三个区域：
-[[/images/editor-view.png|width=640px]]
+<img src="/upupzealot/schema-form-editor/wiki/images/editor-view.png" width="640px" />
 
 #### 组件栏
 视图的最左侧是【组件栏】，可利用拖拽将其中的组件加入中间【搭建区】的表单中
@@ -26,7 +26,7 @@ npm run dev
 ## 导出 schema
 完成表单的搭建后，在搭建区的最下方，点击【结构】按钮便可以在弹出的对话框中查看表单的 schema。  
 在 schema 对话框的右上角，有【复制】和【下载】两个按钮，可用于导出 schema。
-[[/images/export-schema.png|width=640px]]
+<img src="/upupzealot/schema-form-editor/wiki/images/export-schema.png" width="640px" />
 
 ## 渲染表单
 导出 schema 后，便可以在自己的项目中借助 [schema-form-render](http://www.npmjs.com/package/schema-form-render) 组件，将表单重新渲染出来。
